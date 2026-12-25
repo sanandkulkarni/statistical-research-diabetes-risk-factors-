@@ -10,7 +10,7 @@ I carried out a statistical study of which patient characteristics are most clos
 
 | File | What it is |
 |---|---|
-| `data/diabetes.csv` | The raw dataset, exactly as I downloaded it. I never edited it. |
+| `diabetes_raw.csv` | The raw dataset, exactly as I downloaded it. I never edited it. |
 | `diabetes_analysis.xlsx` | My analysis workbook (7 sheets). |
 | `README.md` | This file. |
 
@@ -200,4 +200,12 @@ Pulls the key numbers from the other sheets into one table: means for both group
 - This shows association, not cause and effect.
 
 # Recreate it yourself
-1. Download `diabetes.csv` from
+1. Download the dataset from Kaggle (link above). My copy is saved here as `diabetes_raw.csv`.
+2. Open it in Excel and save a copy as `.xlsx`. Keep the original untouched.
+3. Replace the impossible zeros with the medians in the table above.
+4. Add the `BMI_Group` and `Age_Group` columns.
+5. Build the sheets in the order listed.
+6. Run the ToolPak regression and paste the output into `Regression`.
+
+# Tools
+Microsoft Excel (built-in functions and the Analysis ToolPak).
